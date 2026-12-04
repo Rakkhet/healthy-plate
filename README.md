@@ -76,3 +76,7 @@ python scripts/prepare_foodseg103.py
 - [FoodSeg103](https://huggingface.co/datasets/EduardoPacheco/FoodSeg103) (Wu et al., 2021) รูปตัวอย่างในแอปมาจากชุดนี้
 - [Ultralytics](https://github.com/ultralytics/ultralytics) YOLO26 และ YOLOE-26 (AGPL-3.0)
 - จานสุขภาพ 2:1:1 กรมอนามัย และ Harvard Healthy Eating Plate
+
+## สัญญาอนุญาต
+
+โค้ดใช้ [AGPL-3.0](LICENSE) ตาม Ultralytics ส่วนรูปตัวอย่างเป็นของ FoodSeg103
