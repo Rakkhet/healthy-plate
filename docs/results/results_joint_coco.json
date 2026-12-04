@@ -1,0 +1,67 @@
+{
+  "split": "test",
+  "weights": "models/healthy_plate_seg_joint_coco.pt",
+  "imgsz": 640,
+  "task_level": {
+    "yolo26_seg": {
+      "images": 1267,
+      "ratio_mae": 0.1073,
+      "ratio_mae_per_group": {
+        "vegetable": 0.0926,
+        "carb": 0.1044,
+        "protein": 0.1249
+      },
+      "score_mae": 9.36,
+      "score_within_10": 0.7088,
+      "grade_accuracy": 0.764,
+      "worst_group_accuracy": 0.7182,
+      "unscorable_truth": 67,
+      "unscorable_pred": 66,
+      "ms_per_image": 39.3
+    },
+    "baseline_hsv_kmeans": {
+      "images": 1267,
+      "ratio_mae": 0.3012,
+      "ratio_mae_per_group": {
+        "vegetable": 0.2876,
+        "carb": 0.2915,
+        "protein": 0.3244
+      },
+      "score_mae": 24.21,
+      "score_within_10": 0.2778,
+      "grade_accuracy": 0.5375,
+      "worst_group_accuracy": 0.3804,
+      "unscorable_truth": 67,
+      "unscorable_pred": 39,
+      "ms_per_image": 53.4
+    },
+    "constant_average_plate": {
+      "images": 1267,
+      "ratio_mae": 0.2506,
+      "ratio_mae_per_group": {
+        "vegetable": 0.2472,
+        "carb": 0.2627,
+        "protein": 0.242
+      },
+      "score_mae": 35.63,
+      "score_within_10": 0.1231,
+      "grade_accuracy": 0.1105,
+      "worst_group_accuracy": 0.3646,
+      "unscorable_truth": 67,
+      "unscorable_pred": 0
+    }
+  },
+  "model_level": {
+    "mask_map50": 0.6244,
+    "mask_map50_95": 0.4652,
+    "box_map50": 0.6273,
+    "box_map50_95": 0.4892,
+    "mask_map50_per_class": {
+      "vegetable": 0.7135,
+      "carb": 0.6916,
+      "protein": 0.6924,
+      "fruit": 0.5705,
+      "other": 0.4542
+    }
+  }
+}

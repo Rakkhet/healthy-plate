@@ -1,0 +1,12 @@
+.venv
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+.vscode/
+
+# datasets, saved meals and training runs
+data/
+runs/
+colab_upload/

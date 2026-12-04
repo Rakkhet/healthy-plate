@@ -1,0 +1,14 @@
+# Python 3.12 (PyTorch does not support 3.15 yet)
+ultralytics==8.4.220      # YOLO26-seg, YOLOE-26 (pulls torch, torchvision)
+opencv-python>=4.10
+numpy
+pillow
+scikit-learn
+matplotlib
+pandas
+pyarrow                   # read FoodSeg103 parquet
+huggingface_hub           # download FoodSeg103
+flask>=3.0
+pytest
+# optional: decode iPhone HEIC uploads (pip install pillow-heif)
+# pillow-heif

@@ -1,0 +1,254 @@
+{
+  "rule": "(written before any joint model was trained, 30 Nov 2026):\n  1. Main metric = macro Ratio MAE = the mean of each domain's Ratio MAE (every cuisine counts\n     the same, however many images it has).\n  2. A candidate may replace the reference (first --models entry, the current app model) only if\n     it is better on the macro average AND no single domain gets worse by more than 1.0 point.\n  3. Otherwise keep the reference. After choosing, score the test sets ONCE more\n     (scripts/evaluate_thai.py, team photos with evaluate_wild.py) and report both runs.",
+  "models": {
+    "healthy_plate_seg": {
+      "macro_ratio_mae": 0.1531,
+      "domains": {
+        "foodseg": {
+          "images": 390,
+          "ratio_mae": 0.1114,
+          "ratio_mae_per_group": {
+            "vegetable": 0.1074,
+            "carb": 0.103,
+            "protein": 0.1238
+          },
+          "score_mae": 10.09,
+          "score_within_10": 0.6744,
+          "grade_accuracy": 0.7436,
+          "worst_group_accuracy": 0.7385,
+          "unscorable_truth": 20,
+          "unscorable_pred": 18,
+          "ratio_mae_ci95": [
+            0.0966,
+            0.1274
+          ]
+        },
+        "japanese": {
+          "images": 46,
+          "ratio_mae": 0.2459,
+          "ratio_mae_per_group": {
+            "vegetable": 0.1582,
+            "carb": 0.2384,
+            "protein": 0.3412
+          },
+          "score_mae": 17.09,
+          "score_within_10": 0.5435,
+          "grade_accuracy": 0.7826,
+          "worst_group_accuracy": 0.4565,
+          "unscorable_truth": 11,
+          "unscorable_pred": 13,
+          "ratio_mae_ci95": [
+            0.1788,
+            0.3156
+          ]
+        },
+        "korean": {
+          "images": 50,
+          "ratio_mae": 0.1333,
+          "ratio_mae_per_group": {
+            "vegetable": 0.1383,
+            "carb": 0.116,
+            "protein": 0.1457
+          },
+          "score_mae": 11.34,
+          "score_within_10": 0.56,
+          "grade_accuracy": 0.64,
+          "worst_group_accuracy": 0.68,
+          "unscorable_truth": 0,
+          "unscorable_pred": 1,
+          "ratio_mae_ci95": [
+            0.0886,
+            0.1854
+          ]
+        },
+        "thai": {
+          "images": 48,
+          "ratio_mae": 0.0838,
+          "ratio_mae_per_group": {
+            "vegetable": 0.0906,
+            "carb": 0.0642,
+            "protein": 0.0965
+          },
+          "score_mae": 7.1,
+          "score_within_10": 0.7917,
+          "grade_accuracy": 0.7708,
+          "worst_group_accuracy": 0.75,
+          "unscorable_truth": 1,
+          "unscorable_pred": 1,
+          "ratio_mae_ci95": [
+            0.0453,
+            0.1273
+          ]
+        },
+        "thai_web": {
+          "images": 80,
+          "ratio_mae": 0.1156,
+          "ratio_mae_per_group": {
+            "vegetable": 0.0877,
+            "carb": 0.1286,
+            "protein": 0.1306
+          },
+          "score_mae": 8.8,
+          "score_within_10": 0.775,
+          "grade_accuracy": 0.8625,
+          "worst_group_accuracy": 0.775,
+          "unscorable_truth": 1,
+          "unscorable_pred": 4,
+          "ratio_mae_ci95": [
+            0.0813,
+            0.1551
+          ]
+        },
+        "western": {
+          "images": 19,
+          "ratio_mae": 0.2287,
+          "ratio_mae_per_group": {
+            "vegetable": 0.0824,
+            "carb": 0.2887,
+            "protein": 0.3149
+          },
+          "score_mae": 7.53,
+          "score_within_10": 0.7368,
+          "grade_accuracy": 0.8947,
+          "worst_group_accuracy": 0.5263,
+          "unscorable_truth": 7,
+          "unscorable_pred": 3,
+          "ratio_mae_ci95": [
+            0.1146,
+            0.3483
+          ]
+        }
+      }
+    },
+    "healthy_plate_seg_joint_coco": {
+      "macro_ratio_mae": 0.1011,
+      "domains": {
+        "foodseg": {
+          "images": 390,
+          "ratio_mae": 0.1148,
+          "ratio_mae_per_group": {
+            "vegetable": 0.1023,
+            "carb": 0.1131,
+            "protein": 0.1291
+          },
+          "score_mae": 9.87,
+          "score_within_10": 0.6846,
+          "grade_accuracy": 0.759,
+          "worst_group_accuracy": 0.7231,
+          "unscorable_truth": 20,
+          "unscorable_pred": 21,
+          "ratio_mae_ci95": [
+            0.0987,
+            0.1317
+          ]
+        },
+        "japanese": {
+          "images": 46,
+          "ratio_mae": 0.1306,
+          "ratio_mae_per_group": {
+            "vegetable": 0.1047,
+            "carb": 0.1438,
+            "protein": 0.1431
+          },
+          "score_mae": 14.15,
+          "score_within_10": 0.587,
+          "grade_accuracy": 0.8478,
+          "worst_group_accuracy": 0.7174,
+          "unscorable_truth": 11,
+          "unscorable_pred": 11,
+          "ratio_mae_ci95": [
+            0.0864,
+            0.1789
+          ]
+        },
+        "korean": {
+          "images": 50,
+          "ratio_mae": 0.0965,
+          "ratio_mae_per_group": {
+            "vegetable": 0.1119,
+            "carb": 0.0537,
+            "protein": 0.1239
+          },
+          "score_mae": 7.82,
+          "score_within_10": 0.74,
+          "grade_accuracy": 0.82,
+          "worst_group_accuracy": 0.78,
+          "unscorable_truth": 0,
+          "unscorable_pred": 1,
+          "ratio_mae_ci95": [
+            0.0579,
+            0.1429
+          ]
+        },
+        "thai": {
+          "images": 48,
+          "ratio_mae": 0.0858,
+          "ratio_mae_per_group": {
+            "vegetable": 0.0848,
+            "carb": 0.0796,
+            "protein": 0.0929
+          },
+          "score_mae": 10.6,
+          "score_within_10": 0.6875,
+          "grade_accuracy": 0.7292,
+          "worst_group_accuracy": 0.6875,
+          "unscorable_truth": 1,
+          "unscorable_pred": 1,
+          "ratio_mae_ci95": [
+            0.0575,
+            0.1156
+          ]
+        },
+        "thai_web": {
+          "images": 80,
+          "ratio_mae": 0.0817,
+          "ratio_mae_per_group": {
+            "vegetable": 0.0663,
+            "carb": 0.07,
+            "protein": 0.1087
+          },
+          "score_mae": 10.7,
+          "score_within_10": 0.6375,
+          "grade_accuracy": 0.8,
+          "worst_group_accuracy": 0.75,
+          "unscorable_truth": 1,
+          "unscorable_pred": 0,
+          "ratio_mae_ci95": [
+            0.0614,
+            0.1035
+          ]
+        },
+        "western": {
+          "images": 19,
+          "ratio_mae": 0.0974,
+          "ratio_mae_per_group": {
+            "vegetable": 0.1441,
+            "carb": 0.0087,
+            "protein": 0.1393
+          },
+          "score_mae": 7.63,
+          "score_within_10": 0.7368,
+          "grade_accuracy": 0.8947,
+          "worst_group_accuracy": 0.7895,
+          "unscorable_truth": 7,
+          "unscorable_pred": 8,
+          "ratio_mae_ci95": [
+            0.0395,
+            0.1614
+          ]
+        }
+      },
+      "change_vs_reference": {
+        "foodseg": 0.0034,
+        "japanese": -0.1153,
+        "korean": -0.0368,
+        "thai": 0.002,
+        "thai_web": -0.0339,
+        "western": -0.1313
+      },
+      "passes_rule": true
+    }
+  },
+  "selected": "healthy_plate_seg_joint_coco",
+  "reason": "lower macro Ratio MAE and no domain worse than 0.010"
+}

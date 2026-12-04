@@ -1,0 +1,603 @@
+{
+  "models": {
+    "old_colab640": "healthy_plate_seg_colab640.pt",
+    "app_joint": "healthy_plate_seg.pt"
+  },
+  "review_md5": {
+    "test_thai": "ed769e3e3c2ab26108d686bee71b21cd",
+    "test_web": "e8d4ce33d13049b792ecf504e7a9c0d2",
+    "web_multi": "10856e508e23912f207b41364dc5fca5"
+  },
+  "test_thai": {
+    "images": 55,
+    "ratio_change_between_label_versions": 0.1161,
+    "old_colab640": {
+      "v1": {
+        "images": 55,
+        "ratio_mae": 0.1923,
+        "ratio_mae_per_group": {
+          "vegetable": 0.1761,
+          "carb": 0.1642,
+          "protein": 0.2365
+        },
+        "score_mae": 16.53,
+        "score_within_10": 0.4182,
+        "grade_accuracy": 0.6182,
+        "worst_group_accuracy": 0.4909,
+        "unscorable_truth": 2,
+        "unscorable_pred": 1,
+        "ratio_mae_ci95": [
+          0.1458,
+          0.2421
+        ],
+        "score_mae_ci95": [
+          13.3273,
+          19.8732
+        ]
+      },
+      "v2": {
+        "images": 55,
+        "ratio_mae": 0.1565,
+        "ratio_mae_per_group": {
+          "vegetable": 0.1354,
+          "carb": 0.1458,
+          "protein": 0.1882
+        },
+        "score_mae": 13.05,
+        "score_within_10": 0.4,
+        "grade_accuracy": 0.5273,
+        "worst_group_accuracy": 0.4909,
+        "unscorable_truth": 1,
+        "unscorable_pred": 1,
+        "ratio_mae_ci95": [
+          0.1174,
+          0.2001
+        ],
+        "score_mae_ci95": [
+          10.7273,
+          15.5455
+        ]
+      }
+    },
+    "app_joint": {
+      "v1": {
+        "images": 55,
+        "ratio_mae": 0.164,
+        "ratio_mae_per_group": {
+          "vegetable": 0.1451,
+          "carb": 0.1427,
+          "protein": 0.2043
+        },
+        "score_mae": 14.82,
+        "score_within_10": 0.5091,
+        "grade_accuracy": 0.7091,
+        "worst_group_accuracy": 0.6,
+        "unscorable_truth": 2,
+        "unscorable_pred": 2,
+        "ratio_mae_ci95": [
+          0.1233,
+          0.2062
+        ],
+        "score_mae_ci95": [
+          11.0905,
+          18.4727
+        ]
+      },
+      "v2": {
+        "images": 55,
+        "ratio_mae": 0.1258,
+        "ratio_mae_per_group": {
+          "vegetable": 0.1075,
+          "carb": 0.1342,
+          "protein": 0.1358
+        },
+        "score_mae": 11.45,
+        "score_within_10": 0.5273,
+        "grade_accuracy": 0.6182,
+        "worst_group_accuracy": 0.7273,
+        "unscorable_truth": 1,
+        "unscorable_pred": 2,
+        "ratio_mae_ci95": [
+          0.0912,
+          0.1662
+        ],
+        "score_mae_ci95": [
+          9.0364,
+          14.0545
+        ]
+      }
+    },
+    "colour_baseline": {
+      "v1": {
+        "images": 55,
+        "ratio_mae": 0.2944,
+        "ratio_mae_per_group": {
+          "vegetable": 0.2168,
+          "carb": 0.3272,
+          "protein": 0.3391
+        },
+        "score_mae": 22.8,
+        "score_within_10": 0.3818,
+        "grade_accuracy": 0.6545,
+        "worst_group_accuracy": 0.3818,
+        "unscorable_truth": 2,
+        "unscorable_pred": 0,
+        "ratio_mae_ci95": [
+          0.2519,
+          0.3376
+        ],
+        "score_mae_ci95": [
+          17.9814,
+          27.9091
+        ]
+      },
+      "v2": {
+        "images": 55,
+        "ratio_mae": 0.2655,
+        "ratio_mae_per_group": {
+          "vegetable": 0.2135,
+          "carb": 0.2968,
+          "protein": 0.2864
+        },
+        "score_mae": 23.91,
+        "score_within_10": 0.2364,
+        "grade_accuracy": 0.5455,
+        "worst_group_accuracy": 0.3636,
+        "unscorable_truth": 1,
+        "unscorable_pred": 0,
+        "ratio_mae_ci95": [
+          0.231,
+          0.3035
+        ],
+        "score_mae_ci95": [
+          19.3273,
+          28.7273
+        ]
+      }
+    }
+  },
+  "test_web": {
+    "images": 74,
+    "ratio_change_between_label_versions": 0.1017,
+    "old_colab640": {
+      "v1": {
+        "images": 74,
+        "ratio_mae": 0.2248,
+        "ratio_mae_per_group": {
+          "vegetable": 0.1621,
+          "carb": 0.266,
+          "protein": 0.2462
+        },
+        "score_mae": 17.19,
+        "score_within_10": 0.5541,
+        "grade_accuracy": 0.6622,
+        "worst_group_accuracy": 0.473,
+        "unscorable_truth": 4,
+        "unscorable_pred": 2,
+        "ratio_mae_ci95": [
+          0.1801,
+          0.2701
+        ],
+        "score_mae_ci95": [
+          13.2162,
+          21.4459
+        ]
+      },
+      "v2": {
+        "images": 74,
+        "ratio_mae": 0.1748,
+        "ratio_mae_per_group": {
+          "vegetable": 0.1398,
+          "carb": 0.1847,
+          "protein": 0.2
+        },
+        "score_mae": 15.38,
+        "score_within_10": 0.5135,
+        "grade_accuracy": 0.6757,
+        "worst_group_accuracy": 0.5811,
+        "unscorable_truth": 0,
+        "unscorable_pred": 2,
+        "ratio_mae_ci95": [
+          0.1378,
+          0.2125
+        ],
+        "score_mae_ci95": [
+          11.8243,
+          19.149
+        ]
+      }
+    },
+    "app_joint": {
+      "v1": {
+        "images": 74,
+        "ratio_mae": 0.1632,
+        "ratio_mae_per_group": {
+          "vegetable": 0.1461,
+          "carb": 0.1862,
+          "protein": 0.1574
+        },
+        "score_mae": 16.35,
+        "score_within_10": 0.5,
+        "grade_accuracy": 0.6622,
+        "worst_group_accuracy": 0.6216,
+        "unscorable_truth": 4,
+        "unscorable_pred": 0,
+        "ratio_mae_ci95": [
+          0.1275,
+          0.2011
+        ],
+        "score_mae_ci95": [
+          12.6757,
+          20.1216
+        ]
+      },
+      "v2": {
+        "images": 74,
+        "ratio_mae": 0.1178,
+        "ratio_mae_per_group": {
+          "vegetable": 0.1004,
+          "carb": 0.1184,
+          "protein": 0.1346
+        },
+        "score_mae": 13.32,
+        "score_within_10": 0.5676,
+        "grade_accuracy": 0.7297,
+        "worst_group_accuracy": 0.7432,
+        "unscorable_truth": 0,
+        "unscorable_pred": 0,
+        "ratio_mae_ci95": [
+          0.0929,
+          0.1431
+        ],
+        "score_mae_ci95": [
+          10.2568,
+          16.5003
+        ]
+      }
+    },
+    "colour_baseline": {
+      "v1": {
+        "images": 74,
+        "ratio_mae": 0.2361,
+        "ratio_mae_per_group": {
+          "vegetable": 0.1486,
+          "carb": 0.2719,
+          "protein": 0.2877
+        },
+        "score_mae": 17.0,
+        "score_within_10": 0.3919,
+        "grade_accuracy": 0.7703,
+        "worst_group_accuracy": 0.3514,
+        "unscorable_truth": 4,
+        "unscorable_pred": 3,
+        "ratio_mae_ci95": [
+          0.2026,
+          0.2705
+        ],
+        "score_mae_ci95": [
+          13.6889,
+          20.4598
+        ]
+      },
+      "v2": {
+        "images": 74,
+        "ratio_mae": 0.223,
+        "ratio_mae_per_group": {
+          "vegetable": 0.1755,
+          "carb": 0.2426,
+          "protein": 0.2509
+        },
+        "score_mae": 21.22,
+        "score_within_10": 0.2838,
+        "grade_accuracy": 0.5541,
+        "worst_group_accuracy": 0.4459,
+        "unscorable_truth": 0,
+        "unscorable_pred": 3,
+        "ratio_mae_ci95": [
+          0.1968,
+          0.2501
+        ],
+        "score_mae_ci95": [
+          17.8108,
+          24.6081
+        ]
+      }
+    }
+  },
+  "web_multi": {
+    "images": 92,
+    "ratio_change_between_label_versions": 0.0578,
+    "old_colab640": {
+      "v1": {
+        "images": 92,
+        "ratio_mae": 0.1944,
+        "ratio_mae_per_group": {
+          "vegetable": 0.1549,
+          "carb": 0.2228,
+          "protein": 0.2056
+        },
+        "score_mae": 14.9,
+        "score_within_10": 0.4783,
+        "grade_accuracy": 0.6848,
+        "worst_group_accuracy": 0.5435,
+        "unscorable_truth": 5,
+        "unscorable_pred": 3,
+        "ratio_mae_ci95": [
+          0.1567,
+          0.2346
+        ],
+        "score_mae_ci95": [
+          12.2174,
+          17.7609
+        ]
+      },
+      "v2": {
+        "images": 92,
+        "ratio_mae": 0.1757,
+        "ratio_mae_per_group": {
+          "vegetable": 0.1396,
+          "carb": 0.1947,
+          "protein": 0.1928
+        },
+        "score_mae": 12.61,
+        "score_within_10": 0.5326,
+        "grade_accuracy": 0.6848,
+        "worst_group_accuracy": 0.5435,
+        "unscorable_truth": 4,
+        "unscorable_pred": 3,
+        "ratio_mae_ci95": [
+          0.142,
+          0.2117
+        ],
+        "score_mae_ci95": [
+          10.3367,
+          14.9785
+        ]
+      }
+    },
+    "app_joint": {
+      "v1": {
+        "images": 92,
+        "ratio_mae": 0.1553,
+        "ratio_mae_per_group": {
+          "vegetable": 0.1207,
+          "carb": 0.1858,
+          "protein": 0.1593
+        },
+        "score_mae": 14.0,
+        "score_within_10": 0.5543,
+        "grade_accuracy": 0.7391,
+        "worst_group_accuracy": 0.6087,
+        "unscorable_truth": 5,
+        "unscorable_pred": 3,
+        "ratio_mae_ci95": [
+          0.1206,
+          0.1926
+        ],
+        "score_mae_ci95": [
+          10.9997,
+          17.3264
+        ]
+      },
+      "v2": {
+        "images": 92,
+        "ratio_mae": 0.1495,
+        "ratio_mae_per_group": {
+          "vegetable": 0.1226,
+          "carb": 0.1723,
+          "protein": 0.1537
+        },
+        "score_mae": 14.34,
+        "score_within_10": 0.5326,
+        "grade_accuracy": 0.6522,
+        "worst_group_accuracy": 0.5978,
+        "unscorable_truth": 4,
+        "unscorable_pred": 3,
+        "ratio_mae_ci95": [
+          0.1176,
+          0.1833
+        ],
+        "score_mae_ci95": [
+          11.4348,
+          17.4677
+        ]
+      }
+    },
+    "colour_baseline": {
+      "v1": {
+        "images": 92,
+        "ratio_mae": 0.2747,
+        "ratio_mae_per_group": {
+          "vegetable": 0.1931,
+          "carb": 0.2977,
+          "protein": 0.3333
+        },
+        "score_mae": 23.87,
+        "score_within_10": 0.25,
+        "grade_accuracy": 0.6304,
+        "worst_group_accuracy": 0.337,
+        "unscorable_truth": 5,
+        "unscorable_pred": 6,
+        "ratio_mae_ci95": [
+          0.2408,
+          0.3092
+        ],
+        "score_mae_ci95": [
+          19.9345,
+          27.9783
+        ]
+      },
+      "v2": {
+        "images": 92,
+        "ratio_mae": 0.2626,
+        "ratio_mae_per_group": {
+          "vegetable": 0.1987,
+          "carb": 0.2753,
+          "protein": 0.3138
+        },
+        "score_mae": 23.92,
+        "score_within_10": 0.25,
+        "grade_accuracy": 0.5652,
+        "worst_group_accuracy": 0.3696,
+        "unscorable_truth": 4,
+        "unscorable_pred": 6,
+        "ratio_mae_ci95": [
+          0.2311,
+          0.2949
+        ],
+        "score_mae_ci95": [
+          19.9457,
+          28.1087
+        ]
+      }
+    }
+  },
+  "web_multi_separable": {
+    "images": 77,
+    "ratio_change_between_label_versions": 0.06,
+    "old_colab640": {
+      "v1": {
+        "images": 77,
+        "ratio_mae": 0.1823,
+        "ratio_mae_per_group": {
+          "vegetable": 0.1612,
+          "carb": 0.1938,
+          "protein": 0.1919
+        },
+        "score_mae": 14.81,
+        "score_within_10": 0.4935,
+        "grade_accuracy": 0.6494,
+        "worst_group_accuracy": 0.5325,
+        "unscorable_truth": 3,
+        "unscorable_pred": 2,
+        "ratio_mae_ci95": [
+          0.1456,
+          0.2213
+        ],
+        "score_mae_ci95": [
+          11.7922,
+          17.9481
+        ]
+      },
+      "v2": {
+        "images": 77,
+        "ratio_mae": 0.165,
+        "ratio_mae_per_group": {
+          "vegetable": 0.1457,
+          "carb": 0.1722,
+          "protein": 0.1772
+        },
+        "score_mae": 13.04,
+        "score_within_10": 0.5065,
+        "grade_accuracy": 0.6494,
+        "worst_group_accuracy": 0.5325,
+        "unscorable_truth": 2,
+        "unscorable_pred": 2,
+        "ratio_mae_ci95": [
+          0.131,
+          0.2023
+        ],
+        "score_mae_ci95": [
+          10.4935,
+          15.6237
+        ]
+      }
+    },
+    "app_joint": {
+      "v1": {
+        "images": 77,
+        "ratio_mae": 0.1397,
+        "ratio_mae_per_group": {
+          "vegetable": 0.1179,
+          "carb": 0.1537,
+          "protein": 0.1475
+        },
+        "score_mae": 13.77,
+        "score_within_10": 0.5584,
+        "grade_accuracy": 0.7013,
+        "worst_group_accuracy": 0.6104,
+        "unscorable_truth": 3,
+        "unscorable_pred": 2,
+        "ratio_mae_ci95": [
+          0.108,
+          0.1758
+        ],
+        "score_mae_ci95": [
+          10.4675,
+          17.3646
+        ]
+      },
+      "v2": {
+        "images": 77,
+        "ratio_mae": 0.1389,
+        "ratio_mae_per_group": {
+          "vegetable": 0.1256,
+          "carb": 0.148,
+          "protein": 0.1432
+        },
+        "score_mae": 15.4,
+        "score_within_10": 0.4935,
+        "grade_accuracy": 0.6234,
+        "worst_group_accuracy": 0.5974,
+        "unscorable_truth": 2,
+        "unscorable_pred": 2,
+        "ratio_mae_ci95": [
+          0.1082,
+          0.172
+        ],
+        "score_mae_ci95": [
+          12.0519,
+          19.0779
+        ]
+      }
+    },
+    "colour_baseline": {
+      "v1": {
+        "images": 77,
+        "ratio_mae": 0.2572,
+        "ratio_mae_per_group": {
+          "vegetable": 0.2097,
+          "carb": 0.2596,
+          "protein": 0.3022
+        },
+        "score_mae": 24.3,
+        "score_within_10": 0.2727,
+        "grade_accuracy": 0.5714,
+        "worst_group_accuracy": 0.3506,
+        "unscorable_truth": 3,
+        "unscorable_pred": 6,
+        "ratio_mae_ci95": [
+          0.2215,
+          0.2938
+        ],
+        "score_mae_ci95": [
+          19.9347,
+          28.9354
+        ]
+      },
+      "v2": {
+        "images": 77,
+        "ratio_mae": 0.2474,
+        "ratio_mae_per_group": {
+          "vegetable": 0.2105,
+          "carb": 0.2457,
+          "protein": 0.2859
+        },
+        "score_mae": 24.77,
+        "score_within_10": 0.2597,
+        "grade_accuracy": 0.5195,
+        "worst_group_accuracy": 0.3766,
+        "unscorable_truth": 2,
+        "unscorable_pred": 6,
+        "ratio_mae_ci95": [
+          0.2156,
+          0.2788
+        ],
+        "score_mae_ci95": [
+          20.2201,
+          29.5195
+        ]
+      }
+    }
+  }
+}
